@@ -6,6 +6,6 @@ int main()
     SimpleBox<int> simpleBox;
     simpleBox.setItem(20);
 
-    std::cout << simpleBox.getItem() << std::endl;
+    std::cout << "getItem " << simpleBox.getItem() << std::endl;
     return 0;
 }
