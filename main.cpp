@@ -1,11 +1,12 @@
 #include <iostream>
 #include "SimpleBox.h"
-
+#include "playBox.h"
 int main()
 {
-    SimpleBox<int> simpleBox;
-    simpleBox.setItem(20);
+    //SimpleBox<int> simpleBox;
+    //simpleBox.setItem(20);
 
-    std::cout << "getItem " << simpleBox.getItem() << std::endl;
+    playBox<int> box(10, RED);
+    std::cout << "getItem " << box.getItem() << " color: " << box.getColor() << std::endl;
     return 0;
 }
