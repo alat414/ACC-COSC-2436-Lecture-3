@@ -15,9 +15,9 @@ mysteryBox<ItemType>::mysteryBox(const ItemType& theItem) : firstItemStored(fals
 template<class ItemType>
 void mysteryBox<ItemType>::setItem(const ItemType& theItem)
 {
-    if (!firstItemsStored)
+    if (!firstItemStored)
     {
         SimpleBox<ItemType>::setItem(theItem);
-        firstItemsStored = true;
+        firstItemStored = true;
     }
 }
